@@ -16,3 +16,4 @@
 | 指令目录、专案联络处 | 从[首发大厅实机](../references/游戏画面/大厅实机-孤星.png)提取。原图中这两个标识较小，放大后边缘略软。 |
 | 未来将至、过往未尽、紧握当下 | 分别取自[常驻地图入口](../references/ArknightsAssets2/assets/dyn/ui/retro/mapdecro/retro_permanent_sub_5_lone_trail/)的 `zone_1.png`、`zone_2.png`、`zone_3.png`。保留符号中的小标记及「过往未尽」的 EX。 |
 | 调查收藏 | 文件名与[原始徽章](https://github.com/ArknightsAssets/ArknightsAssets2/tree/cn/assets/dyn/arts/ui/rhine/collection/)一一对应。提取中央图案，保留升级加号和许可纹样，去除盾框、标题和底部装饰。锁定占位图中的同心圆按原图的环形明暗提取。 |
+| 弧光名片 RP（[SVG](弧光-RP.svg) · [透明 PNG](弧光-RP.png)） | 按「弧光」短名片底图重绘，右上角蓝色微标为近似还原。[游戏原始纹理](https://raw.githubusercontent.com/ArknightsAssets/ArknightsAssets2/cn/assets/dyn/arts/ui/namecardskin/%5Buc%5Dnc_arc_1/skin_style/name_card_short.png) |

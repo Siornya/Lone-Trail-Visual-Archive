@@ -10,6 +10,9 @@
 	--color-stripe-green: #87C2B0;
 	--color-stripe-yellow: #EBA93B;
 	--color-stripe-red: #9A2D28;
+
+	/* 缪尔赛思角色强调色，取自「都是缪缪」商品图底部色带。 */
+	--color-muelsyse: #BBC83A;
 }
 
 @font-face {
